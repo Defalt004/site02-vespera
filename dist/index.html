@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a Véspera Skin Lab, uma clínica de estética fictícia com uma experiência digital criada para portfólio.">
+  <meta name="theme-color" content="#21161b">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Véspera Skin Lab | Estética facial e corporal</title>
+  <link rel="icon" href="assets/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="header" id="topo">
+    <div class="shell header-inner">
+      <a class="brand" href="#topo" aria-label="Véspera Skin Lab, início"><img src="assets/brand.svg" alt="" width="34" height="34"><span>Véspera<small>Skin Lab</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation"><span>Menu</span><i aria-hidden="true"></i></button>
+      <nav class="navigation" id="navigation" aria-label="Navegação principal">
+        <a href="#tratamentos">Tratamentos</a><a href="#espaco">O espaço</a><a href="#duvidas">Dúvidas</a>
+        <button class="button button-outline" type="button" data-book>Simular agendamento</button>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-photo"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker"><span></span> Estética facial e corporal</p>
+          <h1 id="hero-title" aria-label="Cuidado que começa na pele."><span><span>Cuidado que</span></span><span><span id="hero-warp"><span class="warp-word">começa</span> <span class="warp-word">na</span> <span class="warp-word">pele.</span></span></span></h1>
+          <p class="hero-text">Da primeira avaliação à rotina de cuidado, uma experiência guiada pelo que faz sentido para você.</p>
+          <div class="hero-actions"><button class="button button-light" type="button" data-book>Simular agendamento</button><a class="text-link" href="#tratamentos">Explorar tratamentos</a></div>
+        </div>
+        <a class="hero-index" href="#tratamentos"><span aria-hidden="true"></span> Conheça a Véspera</a>
+      </div>
+    </section>
+
+    <section class="treatments" id="tratamentos" aria-labelledby="treatments-title">
+      <div class="shell section-space">
+        <div class="section-heading" data-reveal>
+          <h2 id="treatments-title">Tratamentos</h2>
+          <p>Explore as áreas de cuidado e veja como seria uma visita à clínica.</p>
+        </div>
+        <div class="catalog" data-reveal>
+          <div class="catalog-controls" role="group" aria-label="Áreas de tratamento">
+            <button type="button" aria-pressed="true" data-treatment="face"><span>Facial</span><i aria-hidden="true"></i></button>
+            <button type="button" aria-pressed="false" data-treatment="body"><span>Corporal</span><i aria-hidden="true"></i></button>
+            <button type="button" aria-pressed="false" data-treatment="tech"><span>Tecnologias</span><i aria-hidden="true"></i></button>
+          </div>
+          <div class="catalog-stage">
+            <div class="catalog-content">
+              <p class="eyebrow" id="catalog-label">Cuidado facial</p>
+              <h3 id="catalog-title">Seu rosto, seu ritmo.</h3>
+              <p id="catalog-description">Uma pausa para conversar sobre a pele, a rotina e o que você gostaria de cuidar no dia a dia.</p>
+              <ul id="catalog-items"><li>Avaliação facial</li><li>Limpeza de pele</li><li>Ritual de hidratação</li></ul>
+              <button class="text-link" type="button" data-book="Facial" id="catalog-book">Simular visita facial</button>
+            </div>
+            <div class="catalog-photo"><img id="catalog-image" src="assets/face.webp" alt="Pessoa de olhos fechados em um ambiente de luz suave" loading="lazy" width="480" height="780"></div>
+          </div>
+        </div>
+        <p id="catalog-status" class="visually-hidden" role="status"></p>
+      </div>
+    </section>
+
+    <section class="studio" id="espaco" aria-labelledby="studio-title">
+      <div class="shell studio-layout">
+        <div class="studio-photo" data-reveal><img src="assets/studio.webp" alt="Sala de atendimento com madeira escura e iluminação âmbar" loading="lazy" width="480" height="780"></div>
+        <div class="studio-content" data-reveal>
+          <h2 id="studio-title">O espaço da Véspera</h2>
+          <p>Luz indireta, materiais naturais e uma sala reservada. A Véspera foi imaginada para dar tempo a cada etapa da visita, da conversa à orientação final.</p>
+          <ol class="journey">
+            <li><div><h3>Escuta</h3><p>Você conta o que trouxe você até aqui.</p></div></li>
+            <li><div><h3>Avaliação</h3><p>A equipe conversa sobre suas preferências e explica as opções.</p></div></li>
+            <li><div><h3>Próximos passos</h3><p>Você sai com clareza para decidir como seguir.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="duvidas" aria-labelledby="faq-title">
+      <div class="shell faq-layout">
+        <h2 id="faq-title" data-reveal>Dúvidas antes da visita</h2>
+        <div class="faq-list" data-reveal>
+          <details name="duvidas"><summary>Como é a primeira avaliação?</summary><div><p>Na experiência da Véspera, a primeira visita começa com uma conversa sobre sua rotina e seus objetivos. A equipe explica as opções de cuidado e você decide se quer seguir.</p></div></details>
+          <details name="duvidas"><summary>Preciso escolher um tratamento antes?</summary><div><p>Você pode começar pela avaliação inicial. A conversa serve para entender suas preferências e esclarecer dúvidas antes de escolher uma opção.</p></div></details>
+          <details name="duvidas"><summary>O agendamento reserva um horário real?</summary><div><p>A agenda é uma demonstração deste projeto de portfólio. Você pode experimentar o fluxo com horários ilustrativos, sem enviar informações pessoais.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="shell closing-inner" data-reveal><h2 id="closing-title">Experimente a primeira visita.</h2><button class="button button-light" type="button" data-book>Simular agendamento</button></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-main">
+      <a class="brand" href="#topo" aria-label="Véspera Skin Lab, início"><img src="assets/brand.svg" alt="" width="34" height="34"><span>Véspera<small>Skin Lab</small></span></a>
+      <p>Clínica fictícia criada para portfólio.<br>As imagens são ilustrativas.</p>
+      <a class="text-link" href="#topo">Voltar ao início</a>
+    </div>
+  </footer>
+
+  <dialog class="booking" aria-labelledby="booking-title">
+    <button class="close-modal" type="button" aria-label="Fechar agendamento" data-close>×</button>
+    <div id="booking-options">
+      <p class="eyebrow">Agenda demonstrativa</p>
+      <h2 id="booking-title">Sua primeira visita.</h2>
+      <p>Escolha um atendimento e um horário ilustrativo.</p>
+      <label for="service">Atendimento</label>
+      <select id="service"><option>Avaliação inicial</option><option>Facial</option><option>Corporal</option><option>Tecnologias</option></select>
+      <fieldset class="time-list">
+        <legend>Horário</legend>
+        <label><input type="radio" name="time" value="10h00" checked><span>10h00</span></label>
+        <label><input type="radio" name="time" value="14h30"><span>14h30</span></label>
+        <label><input type="radio" name="time" value="16h00"><span>16h00</span></label>
+      </fieldset>
+      <button class="button button-dark" type="button" id="booking-confirm">Confirmar simulação</button>
+    </div>
+    <div id="booking-success" hidden>
+      <span class="booking-check" aria-hidden="true"></span>
+      <h2 id="success-title" tabindex="-1">Simulação concluída.</h2>
+      <p id="success-details"></p>
+      <p>Este horário é fictício.</p>
+      <button class="button button-dark" type="button" data-close>Voltar ao site</button>
+    </div>
+  </dialog>
+</body>
+</html>
