@@ -1,3 +1,5 @@
 .taste-skill/
 *.b64
 *.png
+.env
+.env.*
