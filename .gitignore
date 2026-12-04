@@ -3,3 +3,13 @@
 *.png
 .env
 .env.*
+
+# segurança: nunca versionar segredos, mapas de código nem artefatos internos
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.map
+.superpowers/
+.vercel/
