@@ -36,6 +36,27 @@ Não há instalação nem compilação. Abra `dist/index.html` no navegador, ou 
 npx serve dist
 ```
 
+## Como abrir
+
+No Windows, dê dois cliques em **`Abrir Vespera.cmd`**. Ele serve a pasta `dist/` com `python -m http.server` (ou, sem Python, com `scripts/serve.mjs` em Node) e abre o navegador em `http://127.0.0.1:4174/`. Porta diferente: defina `PORT` antes de abrir.
+
+## Como encerrar
+
+Feche a janela do `Abrir Vespera.cmd` (ou aperte `Ctrl+C` no terminal).
+
+## Testes
+
+```bash
+node scripts/check-links.mjs     # valida dist/index.html (links locais, âncoras, H1, canonical)
+python -P tests-browser/smoke.py # fumaça no navegador (Python + Playwright)
+```
+
+O teste de fumaça serve `dist/` em uma porta livre e o abre em 1440x900, em 390x844 com toque e com movimento reduzido. Confere status 200, título, um único H1, ausência de erros no console, a troca de categoria do catálogo e a conclusão da agenda simulada, garantindo que nenhuma requisição saia da origem durante a simulação. Precisa de `pip install playwright` e `playwright install chromium`; `SMOKE_URL` aponta para um servidor já no ar.
+
+## CI
+
+`.github/workflows/ci.yml` roda em push na `main` e em pull requests, com permissão só de leitura, e executa `scripts/check-links.mjs` em Node 22. Como o site é estático e não tem build nem dependências, não há `npm ci` nem compilação; o teste de fumaça roda localmente.
+
 ## Estrutura
 
 ```
